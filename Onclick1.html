@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Onclick1.css">
+</head>
+<body>
+    <div>
+    <div class="contenedor_superior">
+        <h1>Petlopedia</h1>
+        <input type="text" placeholder="Buscar mascotas...">
+        <button id="botton">Iniciar sesión</button>
+    </div>
+    <div class="contenedor">
+            <div class="contenedor_gato">
+        <h1 id="titulo-definicion">Gato Atigrado</h1>
+        <h2>sustantivo</h2>
+        <h3>Plural: Gatos Atigrados</h3>
+        <p>Un gato con un pelaje distintivo que presenta rayas, puntos o patrones en remolino, usualemente con una marca en forma de "M" en su frente.</p>
+        <button id="botonlike">Me gusta</button>
+            <div class="modalcontainer" id="modalcontainer"></div>
+                <div class="modal">
+                    <p>
+                        Gatito Atigrado was liked
+                    </p>
+                <button id="Ok">Ok</button>
+                </div>
+            </div>
+        <span class="count">0</span>
+    </div>
+
+    <div class="contenedor">
+            <div class="contenedor_perro">
+        <h1>Golden Retriever</h1>
+        <h2>sustantivo</h2>
+        <h3>Plural: Golden Retrievers</h3>
+        <p>Una raza de perro amistosa, inteligente y devota, conocida por su pelaje dorado y su habilidad para recuperar objetos sin dañarlos</p>
+        <button id="botonlike1">Me gusta</button>
+        <div class="modalcontainer" id="modalcontainer1"></div>
+                <div class="modal">
+                    <p>
+                        Golden Retriever was liked
+                    </p>
+                <button id="Ok1">Ok</button>
+                </div>
+                <span class="count">0</span>
+            </div>   
+    </div>
+    <div class="petlopedia"> 
+        <p>Petlopedia está definida por TI</p>
+        <label for="Agregar Definición">
+            <input type="submit" id="Agregar-Definición" name="Agregar Definición" value="Agregar Definición">
+    </div>
+    <script src="Onclick1.js"></script>
+</body>
+</html>
